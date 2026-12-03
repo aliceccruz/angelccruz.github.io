@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enter your phone number</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+
+    <p id="hint" class="hint">Press any key to begin</p>
+
+    <div id="phone-display" class="keycap display" aria-live="polite">Phone #</div>
+
+    <!-- Each card has a front (emoticon) and a back (number).
+         Your JS adds/removes the "flipped" class on each .card
+         and sets the text of each .card-back. -->
+    <div id="keypad" class="keypad">
+      <div class="card" data-index="0"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">7</div>
+      </div></div>
+
+      <div class="card" data-index="1"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">8</div>
+      </div></div>
+
+      <div class="card" data-index="2"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">9</div>
+      </div></div>
+
+      <div class="card" data-index="3"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">4</div>
+      </div></div>
+
+      <div class="card" data-index="4"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">5</div>
+      </div></div>
+
+      <div class="card" data-index="5"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">6</div>
+      </div></div>
+
+      <div class="card" data-index="6"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">1</div>
+      </div></div>
+
+      <div class="card" data-index="7"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">2</div>
+      </div></div>
+
+      <div class="card" data-index="8"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">3</div>
+      </div></div>
+
+      <!-- Bottom key, centered in the middle column -->
+      <div class="card card-zero" data-index="9"><div class="card-inner">
+        <div class="keycap card-front">:3</div>
+        <div class="keycap card-back">0</div>
+      </div></div>
+    </div>
+
+    <!-- Hidden until your JS adds the "show" class -->
+    <button id="enter-btn" class="keycap enter-btn" type="button">Enter</button>
+
+  </main>
+</body>
+</html>
