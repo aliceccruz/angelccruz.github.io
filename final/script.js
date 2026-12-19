@@ -28,7 +28,6 @@ let block = true;
         return shuffled;
     }
 
-   
     // Press any key to flip cards for 1 second
 
     function showNumbers(){
@@ -41,8 +40,6 @@ let block = true;
                     card.classList.add('flipped');
                 });
 
-
-     
                 setTimeout(function(){
                     block = false;
                     cards.forEach(function(card){
@@ -51,7 +48,6 @@ let block = true;
                     }, 2000);
                 
                 };
-   
 
     document.addEventListener('keydown', function(event) {
         if (begun === false){
@@ -63,7 +59,7 @@ let block = true;
             enterButton.classList.remove('show')
             showNumbers();
             if(currentNumber.length === 0){
-                phoneDisplay.textContent = ('phone #');
+                phoneDisplay.textContent = ('Phone #');
             } 
         }
     });
@@ -84,6 +80,6 @@ let block = true;
 
         if(currentNumber.length > 0){
             title.textContent = 'Press delete to reshuffle';
-        }
+        };
     });
 });
