@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Design thinking cycle</title>
+<meta name="claude:search" content="An interactive design thinking cycle with seven colorful steps: Empathy, Define, Ideate, Sort, Prototype, Test and Debrief. Click a step to open a popup describing it. Pink arrows show where to loop back. Playful, bubbly style, like a design thinking poster.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="top">
+    <div>
+      <h1>Design thinking cycle</h1>
+      <p class="hint">Click a step to see what happens there. Click a pink arrow to see why you loop back.</p>
+    </div>
+    <img class="logo" src="logo.svg" alt="AV logo">
+  </header>
+
+  <svg viewBox="0 0 1300 900" role="group" aria-label="Design thinking cycle with seven steps">
+    <defs>
+      <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--arrow)"/></marker>
+      <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--loop)"/></marker>
+    </defs>
+
+    <!-- main flow arrows -->
+    <g id="flow">
+      <path class="arrow draw" pathLength="1" marker-end="url(#ah)" d="M780,76 Q880,85 945,155"/>
+      <path class="arrow draw" pathLength="1" marker-end="url(#ah)" d="M1020,285 Q1065,360 1045,460"/>
+      <path class="arrow draw" pathLength="1" marker-end="url(#ah)" d="M1035,590 Q1020,670 960,715"/>
+      <path class="arrow draw" pathLength="1" marker-end="url(#ah)" d="M778,824 Q680,860 575,825"/>
+      <path class="arrow draw" pathLength="1" marker-end="url(#ah)" d="M368,746 Q300,700 285,607"/>
+      <path class="arrow draw" pathLength="1" marker-end="url(#ah)" d="M248,472 Q230,360 295,285"/>
+      <path class="arrow draw" pathLength="1" marker-end="url(#ah)" d="M375,165 Q430,105 545,88"/>
+    </g>
+
+    <g id="loops"></g>
+    <g id="nodes"></g>
+  </svg>
+</main>
+
+<dialog id="dlg" aria-labelledby="dtitle">
+  <div class="dhead" id="dhead">
+    <div><h2 id="dtitle"></h2><p id="dtag"></p></div>
+    <button class="close" id="close" aria-label="Close">&times;</button>
+  </div>
+  <div class="dbody" id="dbody"></div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
